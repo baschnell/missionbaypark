@@ -151,7 +151,9 @@ export default function LeadershipPage() {
             Conservancy is being built so that no single person — including the
             founder — can speak for it alone. The founding Board is what makes the
             unified voice real. He is currently the only named Conservancy
-            leader; additional trustees have not yet been seated.
+            leader; additional trustees have not yet been seated. A July 2026
+            op-ed byline describing him as “board chair” is a self-description,
+            not evidence of a seated public Board slate.
           </p>
         </div>
       </section>

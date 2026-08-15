@@ -139,24 +139,26 @@ export default function AboutPage() {
             <div className="timeline-item">
               <div className="timeline-year">2027</div>
               <p>
-                Updated Master Plan draft · De Anza Natural construction begins
+                Ambition: updated Master Plan draft · De Anza Natural construction
+                begins (not a verified schedule)
               </p>
             </div>
             <div className="timeline-item">
               <div className="timeline-year">2028</div>
-              <p>Master Plan adopted by City · LCP certification advanced</p>
+              <p>Ambition: Master Plan adopted by City · LCP certification advanced</p>
             </div>
             <div className="timeline-item">
               <div className="timeline-year">2030</div>
               <p>
-                First major wetland restoration complete · endowment reaches $10M
+                Ambition: first major wetland restoration complete · endowment
+                reaches $10M
               </p>
             </div>
             <div className="timeline-item">
               <div className="timeline-year">2035</div>
               <p>
-                Mission Bay recognized as a national model of resilient urban
-                parkland
+                Ambition: Mission Bay recognized as a national model of resilient
+                urban parkland
               </p>
             </div>
           </div>

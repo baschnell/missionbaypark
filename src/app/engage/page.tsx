@@ -17,7 +17,7 @@ export default function EngagePage() {
         title="Roll up"
         accent="your sleeves."
         accentClass="accent-sunset"
-        lede="The Volunteer Task Force is open for sign-ups. Whether you have one Saturday a month or one hour a week, we'll match you to work that delivers visible impact — protecting restrooms and caring for Mission Bay."
+        lede="Volunteer Task Force sign-ups are open. Whether you have one Saturday a month or one hour a week, we'll match you to work that delivers visible impact — protecting restrooms and caring for Mission Bay. The Task Force itself has not yet kicked off; a City Special Use Permit is still sought, not granted."
         actions={
           <>
             <ButtonLink href="#signup">Sign up</ButtonLink>
@@ -33,13 +33,14 @@ export default function EngagePage() {
           <p className="section-kicker">How adoption works</p>
           <h2 className="section-title">One restroom. One sponsor. Daily standards.</h2>
           <p className="section-lede">
-            With the City&apos;s support, we will help in every way possible to
-            protect at-risk restrooms — whether that&apos;s raising funds for
-            supplies so restrooms can remain open on peak days, or providing
-            contract cleaning services where the City budget falls short. Much
-            like Forever Balboa Park and the La Jolla Coast Conservancy, we will
-            seek a partnership with the City — a permit to maintain where they
-            cannot.
+            With the City&apos;s support, we will help protect Mission Bay
+            restrooms beyond temporary mid-year patches — whether that&apos;s
+            raising funds for supplies so restrooms can remain open on peak days,
+            or providing contract cleaning services where the City budget falls
+            short. Much like Forever Balboa Park and the La Jolla Coast
+            Conservancy, we will seek a partnership with the City — a Special Use
+            Permit to maintain where they cannot. As of August 2026 that permit
+            has not been granted; no first restroom adoption has been announced.
           </p>
           <p className="section-lede">
             Each adopted restroom is paired with a sponsoring donor and a

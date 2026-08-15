@@ -1270,11 +1270,13 @@ details.faq p {
  font-size: 0.78rem;
  letter-spacing: 0.02em;
  border-bottom: 2px solid var(--sunset);
- position: relative;
- z-index: 1100;
+ position: sticky;
+ top: 64px;
+ z-index: 999;
+ margin-top: 64px;
 }
 .site-alert-inner {
- max-width: 1180px;
+ max-width: 1280px;
  margin: 0 auto;
  padding: 10px 44px 10px 24px;
  display: flex;
@@ -1282,6 +1284,8 @@ details.faq p {
  gap: 12px;
  line-height: 1.4;
 }
+.site-alert-text { margin: 0; flex: 1 1 auto; }
+.site-alert p { margin: 0; }
 .site-alert-dot {
  flex-shrink: 0;
  width: 8px;

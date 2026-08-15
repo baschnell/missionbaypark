@@ -53,12 +53,20 @@ export default function AdvocacyPage() {
           <p className="section-lede">
             This is an open process. Published drafts. Public comment.
             Cross-sector working groups. Direct alignment with the 2025 Coastal
-            Resilience Master Plan. Our target is a fully integrated plan adopted
-            by 2028 — in time for De Anza Natural construction. An updated Master
-            Plan also returns local control: the 1994 plan effectively serves as
-            Mission Bay&apos;s Local Coastal Program (LCP). Re-certifying the
-            updated plan as the LCP means day-to-day permit authority can move at
-            the speed San Diegans deserve.
+            Resilience Master Plan. Our target remains a fully integrated plan
+            adopted by 2028 — in time for De Anza Natural construction if that
+            schedule holds. As of August 2026, no verified City or California
+            Coastal Commission action on De Anza Natural / the related LCP
+            amendment has been logged after May 2026: Council adopted De Anza
+            Natural May 14, 2024; CCC received LCP-6-SAN-24-0037-3 on Sep 10,
+            2024; a 2025 non-filing letter said the package was not complete. Do
+            not treat radio commentary as a hearing outcome or certification.
+          </p>
+          <p className="section-lede">
+            An updated Master Plan also returns local control: the 1994 plan
+            effectively serves as Mission Bay&apos;s Local Coastal Program (LCP).
+            Re-certifying the updated plan as the LCP means day-to-day permit
+            authority can move at the speed San Diegans deserve.
           </p>
 
           <div className="timeline">
@@ -72,25 +80,25 @@ export default function AdvocacyPage() {
             <div className="timeline-item">
               <div className="timeline-year">2027</div>
               <p>
-                Updated Master Plan draft published · 500+ community comments ·
-                cross-sector stakeholder coalition · De Anza Natural construction
-                begins
+                Ambition: updated Master Plan draft · community comment ·
+                stakeholder coalition · De Anza Natural construction begins
+                (aspirational — not a verified City/CCC schedule)
               </p>
             </div>
             <div className="timeline-item">
               <div className="timeline-year">2028</div>
               <p>
-                Updated Master Plan formally adopted by City · re-certified as the
-                LCP · recreation, nature, and commerce reinforcing each other as
-                one living system
+                Ambition: updated Master Plan formally adopted by City ·
+                re-certified as the LCP · recreation, nature, and commerce
+                reinforcing each other as one living system
               </p>
             </div>
             <div className="timeline-item">
               <div className="timeline-year">2030–35</div>
               <p>
-                Coordinated investment strategy · adaptive management operational
-                · Mission Bay recognized as a national model of community-led,
-                resilient urban parkland
+                Ambition: coordinated investment strategy · adaptive management
+                operational · Mission Bay recognized as a national model of
+                community-led, resilient urban parkland
               </p>
             </div>
           </div>
@@ -161,7 +169,7 @@ export default function AdvocacyPage() {
             </div>
             <div className="stat">
               <strong>80+</strong>
-              Acres of restoration underway by 2027
+              Ambition: acres of restoration underway by 2027 (aspirational)
             </div>
             <div className="stat">
               <strong>30%</strong>

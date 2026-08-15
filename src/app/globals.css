@@ -285,6 +285,32 @@ main {
   overflow: hidden;
 }
 
+body[data-status-banner="on"] .home-hero {
+  padding-top: 3.5rem;
+  min-height: calc(92vh - 3rem);
+}
+
+body[data-status-banner="on"] .page-hero {
+  padding-top: 5.5rem;
+}
+
+.facility-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.4rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-width: 900px;
+}
+
+.facility-list li {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid rgba(27, 42, 74, 0.1);
+}
+
 .home-hero::before {
   content: "";
   position: absolute;

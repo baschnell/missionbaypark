@@ -12,7 +12,7 @@ export const meta: ContentMeta = {
   title: "Three-Year Budget Trajectory: Proposed vs. Adopted",
   subtitle: "Three Years of Pressure. Time to Step Up.",
   date: "May 6, 2026",
-  historicalNote: "This report was published May 6, 2026 ahead of the FY2027 adoption vote. On June 9, 2026, City Council adopted the FY2027 budget including Mission Bay restroom closures. In July 2026, 13 of 28 Mission Bay restrooms closed. In mid-August 2026, the City announced those Mission Bay restrooms would reopen (starting Aug 14), funded through the remainder of the year pending further budget review. This archival document preserves the report's original analysis of the proposed budget; adopted figures and subsequent reopening are noted where tables previously showed TBD.",
+  historicalNote: "This report was published May 6, 2026 ahead of the FY2027 adoption vote. Verified afterward: June 9 Council unanimously adopted FY2027 without restoring Mission Bay restroom cuts (official Parks lines: close 13 Mission Bay restrooms −5.68 GMW2 / −$546,996; reduce 7 Fiesta Island portables −$17,640); Gloria signed June 10; FY27 began July 1; early July closures followed; Aug 12–14 temporary reopen of the 13 named Mission Bay facilities funded $200k only through Dec. 31, 2026 (Fiesta Island portables not restored). This page preserves the original proposed-budget analysis; see Progress for the dated outcome log.",
 };
 
 export const sections: ContentSection[] = [
@@ -98,7 +98,7 @@ export const sections: ContentSection[] = [
 <tr><td>FY26</td><td>Proposed (Apr 2025)</td><td>105.10</td><td>$17,962,840</td><td>−7.50 FTE (restrooms targeted)</td></tr>
 <tr><td>FY26</td><td>Adopted</td><td>113.60</td><td>$18,817,401</td><td>Cut reversed + 1.0 FTE added</td></tr>
 <tr><td>FY27</td><td>Proposed (Apr 2026)</td><td>99.10</td><td>$19,241,793</td><td>−14.50 FTE (~2× FY26 ask)</td></tr>
-<tr><td>FY27</td><td>Adopted (Jun 9, 2026)</td><td colspan="2">See note</td><td>Council adopted FY2027 including Mission Bay restroom closures. Exact division FTE/dollar totals are not independently re-sourced here; verified outcomes: 13 of 28 Mission Bay restrooms closed in July 2026, then announced for reopening from Aug 14, 2026 through the remainder of the year. May Revise had restored Shoreline Parks restroom staffing.</td></tr>
+<tr><td>FY27</td><td>Adopted (Jun 9, 2026)</td><td colspan="2">See note</td><td>Council unanimously adopted FY2027; Mission Bay restroom cuts not restored. Official Parks lines: −5.68 GMW2 / −$546,996 (13 Mission Bay restrooms) and −$17,640 (7 Fiesta Island portables). Gloria signed June 10. Exact division-wide adopted FTE totals are not re-sourced here. Aug 12–14: temporary reopen of the 13 named Mission Bay facilities ($200k through Dec. 31 only); Fiesta Island portables not included.</td></tr>
 </tbody>
 </table>
 <p><em>Sources: prbr20240418a-item202 (FY25 deck), prbr20250417a-item205 (FY26 deck), April 16, 2026 P&amp;R Board deck (FY27 proposed). FY27 adopted FTE reflects 113.60 − 5.68 (Mission Bay restrooms) − 6.00 (Beach Maintenance Team) − 1.00 (Carpenter), with 1.82 Shoreline restroom FTE restored per May Revise. Operating $ is proposed plus Shoreline restoration ($155,859). City Summary of FY2027 Budget Changes (June 2026) documents adopted Mission Bay reductions.</em></p>

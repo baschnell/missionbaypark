@@ -23,15 +23,18 @@ export default function PrLaunchPage() {
         <div className="container prose-report">
           <p className="notice">
             <strong>Archival document.</strong> This is the launch press release
-            as issued May 6, 2026. Some near-term targets described here (first
-            adopted restroom, seated founding Board within 60 days) remained
-            aspirational as of August 2026. For current status, see{" "}
-            <Link href="/progress">Progress</Link> and{" "}
-            <Link href="/leadership">Leadership</Link>. The release&apos;s
+            as issued May 6, 2026. Near-term targets described here (first
+            adopted restroom; initial founding Board cohort within 60 days /
+            ~July 5) had not shipped as of August 15, 2026 — logged as slipped on{" "}
+            <Link href="/progress">Progress</Link>. Tax-exempt status remains
+            pending; founding Board recruitment remains open. The release&apos;s
             reference to &ldquo;25 restrooms&rdquo; reflected the April draft
-            package (13 Mission Bay + 5 Shoreline + 7 Fiesta Island); after the
-            May Revise, the live count was 13 Mission Bay restrooms + 7 Fiesta
-            Island portables.
+            package (13 Mission Bay + 5 Shoreline + 7 Fiesta Island). After the
+            May Revise and June 9 adoption, the operated cut was 13 Mission Bay
+            restrooms (−5.68 GMW2, −$546,996) plus 7 Fiesta Island portables
+            (−$17,640). Those 13 closed in early July; a temporary City reopen
+            began August 14 funded only through Dec. 31 — see Progress for the
+            named facilities and funding split.
           </p>
 
           <p>

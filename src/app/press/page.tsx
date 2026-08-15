@@ -6,8 +6,86 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Press & Newsroom",
   description:
-    "Releases, statements, and key facts about the Mission Bay Park Conservancy.",
+    "Releases, statements, and coverage about the Mission Bay Park Conservancy.",
 };
+
+const CLIPS = [
+  {
+    date: "Aug 12–14, 2026",
+    kind: "Coverage",
+    title: "City announces temporary reopen of 13 Mission Bay restrooms",
+    blurb:
+      "Gloria, LaCava (D1), and Campbell (D2) fund a Dec. 31 restore; Parks begins reopening named facilities Aug 14. Conservancy advocated; City executed. Fiesta Island portables not included.",
+    href: "/progress",
+    label: "See Progress log →",
+  },
+  {
+    date: "Aug 4, 2026",
+    kind: "Interview",
+    title: "KPBS Midday Edition: Mission Bay Park restrooms remain closed — what’s next",
+    blurb:
+      "Bradley Schnell on the closures, civic partnership, and a Special Use Permit discussion with Parks & Rec (outcome unverified).",
+    href: "https://www.kpbs.org/podcasts/kpbs-midday-edition/mission-bay-park-restrooms-remain-closed-whats-next",
+    label: "Listen at KPBS →",
+    external: true,
+  },
+  {
+    date: "Jul 14, 2026",
+    kind: "Op-ed",
+    title:
+      "A civic partnership can provide the stewardship Mission Bay deserves",
+    blurb:
+      "Schnell op-ed in Beach & Bay Press / OB Rag. Byline says “founder and board chair” — self-description; founding Board slate not yet seated.",
+    href: "https://obrag.org/2026/07/a-civic-partnership-can-provide-the-stewardship-mission-bay-deserves/",
+    label: "Read at obrag.org →",
+    external: true,
+  },
+  {
+    date: "Early July 2026",
+    kind: "Coverage",
+    title: "Mission Bay restrooms close under adopted FY2027 budget",
+    blurb:
+      "13 permanent restrooms closed; 7 Fiesta Island portables removed. Local TV and Times of San Diego coverage; Schnell quoted.",
+    href: "https://timesofsandiego.com/life/2026/07/15/mission-bay-park-bathrooms-restrooms-city-closures/",
+    label: "Times of San Diego →",
+    external: true,
+  },
+  {
+    date: "Jun 2, 2026",
+    kind: "Interview",
+    title: "Newsradio 600 KOGO: Bradley Schnell live",
+    blurb: "Founder on air about the Conservancy and restroom advocacy.",
+    href: "/progress",
+    label: "Audio on Progress →",
+  },
+  {
+    date: "May 6, 2026",
+    kind: "Launch",
+    title: "Launch press release",
+    blurb:
+      "Citizen-led 501(c)(3) launches to fulfill the promise of America’s largest aquatic park. Archival document.",
+    href: "/pr-launch",
+    label: "Read release →",
+  },
+  {
+    date: "May 6, 2026",
+    kind: "Conservancy Report",
+    title: "Three-Year Budget Trajectory: Proposed vs. Adopted",
+    blurb:
+      "Archival May analysis of FY25–FY27 proposals, with Progress-log updates for June adoption and August temporary reopen.",
+    href: "/report-budget-trajectory",
+    label: "Read the report →",
+  },
+  {
+    date: "May 7, 2026",
+    kind: "Research Brief",
+    title: "What AB 2525 Means for Mission Bay Park",
+    blurb:
+      "Historical research brief. Bill ordered inactive May 27; not enacted; still on Assembly inactive file mid-August.",
+    href: "/report-ab2525",
+    label: "Read the brief →",
+  },
+] as const;
 
 export default function PressPage() {
   return (
@@ -17,62 +95,56 @@ export default function PressPage() {
         title="Press &"
         accent="Newsroom"
         accentClass="accent-ocean"
-        lede="Releases, statements, and key facts about the Mission Bay Park Conservancy — a citizen-led 501(c)(3) nonprofit founded in 2026 to help the community deliver on the Mission Bay Park Master Plan."
+        lede="Releases, interviews, and coverage about the Mission Bay Park Conservancy — a citizen-led 501(c)(3) nonprofit founded in 2026 (tax-exempt status pending) to help the community deliver on the Mission Bay Park Master Plan."
       />
 
       <section className="section section-white">
         <div className="container">
-          <p className="section-kicker">Featured release · May 6, 2026</p>
+          <p className="section-kicker">Latest · August 2026</p>
           <article className="press-card" style={{ marginBottom: "2rem" }}>
-            <h2 style={{ fontFamily: "var(--font-display)", fontSize: "2rem", marginTop: 0 }}>
-              Mission Bay Park Conservancy Launches to Partner with City and
-              Community on Central Park Model for San Diego&apos;s Largest
-              Aquatic Park
+            <h2
+              style={{
+                fontFamily: "var(--font-display)",
+                fontSize: "2rem",
+                marginTop: 0,
+              }}
+            >
+              Temporary reopen of 13 Mission Bay restrooms — dated facts
             </h2>
             <p>
-              A citizen-led 501(c)(3) nonprofit fulfilling the 80-year-old promise
-              of America&apos;s largest aquatic park — pioneered by New York&apos;s
-              Central Park Conservancy and locally adapted by Forever Balboa Park.
+              FY2027 closed thirteen named Mission Bay comfort stations in early
+              July. On August 12–14 the City announced and began a temporary
+              restore funded only through December 31, 2026. Fiesta Island
+              portables remain cut. Full sourced timeline on Progress.
             </p>
             <div className="cta-actions">
-              <ButtonLink href="/pr-launch">Read full release →</ButtonLink>
-              <ButtonLink href={mailto("Media inquiry", undefined, SITE.pressEmail)} variant="secondary">
+              <ButtonLink href="/progress">Open Progress log →</ButtonLink>
+              <ButtonLink
+                href={mailto("Media inquiry", undefined, SITE.pressEmail)}
+                variant="secondary"
+              >
                 Media inquiry
               </ButtonLink>
             </div>
           </article>
 
           <div className="card-grid">
-            <article className="press-card">
-              <p className="section-kicker">May 6, 2026 · Launch</p>
-              <h3>
-                Mission Bay Park Conservancy Launches…
-              </h3>
-              <p>
-                Citizen-led 501(c)(3) launches to fulfill the 80-year-old promise
-                of America&apos;s largest aquatic park.
-              </p>
-              <Link href="/pr-launch">Read release →</Link>
-            </article>
-            <article className="press-card">
-              <p className="section-kicker">May 6, 2026 · Conservancy Report</p>
-              <h3>Three-Year Budget Trajectory: Proposed vs. Adopted</h3>
-              <p>
-                A complete proposed-vs-adopted comparison across FY2025, FY2026,
-                and FY2027 — with archival updates on the June adoption and August
-                restroom reopenings.
-              </p>
-              <Link href="/report-budget-trajectory">Read the report →</Link>
-            </article>
-            <article className="press-card">
-              <p className="section-kicker">May 7, 2026 · Research Brief</p>
-              <h3>What AB 2525 Means for Mission Bay Park</h3>
-              <p>
-                Historical research brief analyzing AB 2525 (Ward). The bill was
-                ordered to the inactive file on May 27, 2026.
-              </p>
-              <Link href="/report-ab2525">Read the brief →</Link>
-            </article>
+            {CLIPS.map((clip) => (
+              <article key={`${clip.date}-${clip.title}`} className="press-card">
+                <p className="section-kicker">
+                  {clip.date} · {clip.kind}
+                </p>
+                <h3>{clip.title}</h3>
+                <p>{clip.blurb}</p>
+                {"external" in clip && clip.external ? (
+                  <a href={clip.href} target="_blank" rel="noopener noreferrer">
+                    {clip.label}
+                  </a>
+                ) : (
+                  <Link href={clip.href}>{clip.label}</Link>
+                )}
+              </article>
+            ))}
           </div>
         </div>
       </section>
@@ -98,7 +170,8 @@ export default function PressPage() {
               nonprofit founded in 2026 (tax-exempt status pending) to deliver on
               the vision of the Mission Bay Park Master Plan. We operate as a
               community catalyst — private funds, professional expertise, and
-              community programming — while public ownership remains intact.
+              community programming — while public ownership remains intact. A
+              founding Board of 7–11 trustees is still being recruited.
             </p>
           </article>
         </div>

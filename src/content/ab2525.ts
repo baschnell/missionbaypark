@@ -4,7 +4,7 @@ export const meta: ContentMeta = {
   title: "What AB 2525 Means for Mission Bay Park",
   subtitle: "Conservancy Research Brief",
   date: "May 7, 2026",
-  historicalNote: "This is a historical research document. AB 2525 was ordered to the inactive file on May 27, 2026, at Assembly Member Chris Ward's request. The bill did not advance to enactment. The analysis below describes the bill as proposed during its legislative consideration; present-tense framing about the bill advancing has been rewritten in past or conditional form.",
+  historicalNote: "This is a historical research document. AB 2525 was ordered to the inactive file on May 27, 2026, at Assembly Member Chris Ward's request. As of mid-August 2026 it remained on the Assembly Inactive File (e.g. Aug 17 item A-17). It was not enacted. The 2026 session runs through Aug 31, so the bill could theoretically be taken off the file; there is no evidence Ward has done so — treat as dead for this year. The analysis below describes the bill as proposed during legislative consideration.",
 };
 
 export const sections: ContentSection[] = [

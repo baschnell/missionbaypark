@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bebas_Neue, DM_Mono, DM_Sans } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
+import { StatusBanner } from "@/components/StatusBanner";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -59,6 +60,7 @@ export default function RootLayout({
     >
       <body>
         <Header />
+        <StatusBanner />
         <main id="main">{children}</main>
         <Footer />
       </body>
